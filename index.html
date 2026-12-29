@@ -1,256 +1,74 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mon Projet — GitHub Pages</title>
-  <meta name="description" content="Page d'accueil hébergée sur GitHub Pages." />
-  <style>
-    :root {
-      --bg: #0d1117;
-      --surface: #161b22;
-      --border: #30363d;
-      --text: #e6edf3;
-      --muted: #8b949e;
-      --accent: #58a6ff;
-      --accent-hover: #79c0ff;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      padding: 2rem 1.5rem;
-      border-bottom: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    header .container {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-weight: 600;
-      font-size: 1.1rem;
-    }
-
-    .brand svg {
-      width: 28px;
-      height: 28px;
-      fill: var(--text);
-    }
-
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 1.25rem;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
-
-    nav a:hover { color: var(--accent); }
-
-    main {
-      flex: 1;
-      padding: 3rem 1.5rem;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 2rem 0 3rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: -0.02em;
-    }
-
-    .hero h1 span { color: var(--accent); }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 600px;
-      margin: 0 auto 2rem;
-    }
-
-    .buttons {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 0.65rem 1.4rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: all 0.2s;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-    }
-
-    .btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .btn.primary {
-      background: var(--accent);
-      color: #0d1117;
-      border-color: var(--accent);
-      font-weight: 600;
-    }
-
-    .btn.primary:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-      color: #0d1117;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.25rem;
-      margin-top: 3rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.5rem;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .card:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 1.5rem;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    footer a { color: var(--accent); text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
-
-    @media (max-width: 600px) {
-      header .container { flex-direction: column; align-items: flex-start; }
-      nav a { margin-left: 0; margin-right: 1rem; }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio BTS SIO – [Votre Nom]</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <div class="container">
-      <div class="brand">
-        <!-- Icône GitHub -->
-        <svg viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
-          0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
-          1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
-          0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0
-          1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0
-          3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013
-          8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-        </svg>
-        Mon Projet
-      </div>
-      <nav>
-        <a href="#accueil">Accueil</a>
-        <a href="#fonctionnalites">Fonctionnalités</a>
-        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-      </nav>
-    </div>
+    <h1>[Votre Prénom Nom]</h1>
+    <p>BTS SIO – Option [SISR / SLAM] – Session 2026</p>
   </header>
 
-  <main class="container">
-    <section class="hero" id="accueil">
-      <h1>Bienvenue sur <span>GitHub Pages</span></h1>
-      <p>
-        Cette page est hébergée gratuitement via GitHub Pages. Personnalisez-la
-        en modifiant simplement ce fichier <code>index.html</code>.
-      </p>
-      <div class="buttons">
-        <a class="btn primary" href="https://github.com/" target="_blank" rel="noopener">
-          Voir le dépôt
-        </a>
-        <a class="btn" href="#fonctionnalites">En savoir plus</a>
+  <nav>
+    <a href="index.html" class="active">Accueil</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="realisations.html">Réalisations</a>
+    <a href="competences.html">Compétences</a>
+    <a href="veille.html">Veille</a>
+    <a href="projet.html">Projet professionnel</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <img class="photo" src="images/photo-profil.jpg" alt="Photo de profil">
+      <h2>Bienvenue sur mon portfolio</h2>
+      <p>[Votre prénom], étudiant·e en BTS SIO option [SISR / SLAM] au [nom du lycée].</p>
+      <div class="tags">
+        <span class="tag">[Compétence 1]</span>
+        <span class="tag">[Compétence 2]</span>
+        <span class="tag">[Compétence 3]</span>
+        <span class="tag">[Compétence 4]</span>
       </div>
     </section>
 
-    <section id="fonctionnalites">
-      <div class="cards">
+    <section>
+      <h2>Présentation</h2>
+      <p>[Quelques lignes de présentation : votre parcours, ce qui vous a amené à l'informatique, ce que vous aimez faire.]</p>
+    </section>
+
+    <section>
+      <h2>Accès rapide</h2>
+      <div class="grid">
         <div class="card">
-          <h3>⚡ Rapide</h3>
-          <p>Un fichier HTML unique, sans dépendance, qui se charge instantanément.</p>
+          <h3>Réalisations</h3>
+          <p>Mes projets de formation et de stage.</p>
+          <a href="realisations.html">Voir les réalisations →</a>
         </div>
         <div class="card">
-          <h3>📱 Responsive</h3>
-          <p>Un design adapté aux mobiles, tablettes et ordinateurs.</p>
+          <h3>Compétences</h3>
+          <p>Tableau de synthèse et compétences du Bloc 1.</p>
+          <a href="competences.html">Voir les compétences →</a>
         </div>
         <div class="card">
-          <h3>🎨 Personnalisable</h3>
-          <p>Modifiez les couleurs via les variables CSS dans <code>:root</code>.</p>
+          <h3>Veille technologique</h3>
+          <p>Ma veille et mes sources.</p>
+          <a href="veille.html">Voir la veille →</a>
         </div>
         <div class="card">
-          <h3>🚀 Gratuit</h3>
-          <p>Hébergement gratuit et HTTPS automatique avec GitHub Pages.</p>
+          <h3>Projet professionnel</h3>
+          <p>Mon objectif et mon parcours.</p>
+          <a href="projet.html">Voir le projet →</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>
-        © 2025 Mon Projet — Hébergé sur
-        <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>
-      </p>
-    </div>
+    <p>© 2026 [Votre Nom] – Portfolio BTS SIO</p>
   </footer>
 </body>
 </html>
